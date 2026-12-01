@@ -1,25 +1,17 @@
 ---
 permalink: /404.html
-layout: page
 ---
-
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div>
+<!doctype html>
+<html lang="en">
+<head>
+<title>Not found · BenixOS</title>
+{% include head.html %}
+</head>
+<body>
+<main>
+  <p class="mark"><a href="/"><img src="/assets/brand/favicon.svg" alt="BenixOS home" style="height:2.5rem"></a></p>
+  <p class="status">404</p>
+  <p>There is no page at this address. <a href="/">Back to benixos.com</a>.</p>
+</main>
+</body>
+</html>
