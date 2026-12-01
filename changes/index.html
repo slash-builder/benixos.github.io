@@ -1,0 +1,16 @@
+---
+layout: default
+title: Changes
+description: Recent commits from the public BenixOS and SlashBuilder repositories.
+---
+<h1>Changes</h1>
+<p>Recent commits to the public BenixOS and SlashBuilder repositories, updated daily. The core BenixOS repository is private, so this page shows the public Kits, the Book and Hearth, not all of the work. Messages are shown as written in each repository.</p>
+<ul class="log">
+{% for c in site.data.changes %}
+  <li>
+    <span class="when">{{ c.date | date: "%-d %b %Y" }}</span>
+    <span><span class="repo">{{ c.name }}</span>{{ c.message | escape }}<a class="sha" href="{{ c.url }}">{{ c.sha }}</a>{% if c.pr %} <a class="sha" href="{{ c.pr }}">PR</a>{% endif %}</span>
+  </li>
+{% endfor %}
+</ul>
+<p class="meta">Last {{ site.data.changes | size }} commits from the last 90 days. Rebuilt daily.</p>

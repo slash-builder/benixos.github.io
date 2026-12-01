@@ -1,0 +1,802 @@
+[
+ {
+  "date": "2026-11-26",
+  "time": "2026-11-26T03:48:52Z",
+  "repo": "slash-builder/storage-kit",
+  "name": "storage-kit",
+  "message": "fix(ns): correct HostDir hard-link, FIFO and version docs; fix a Windows test flake",
+  "sha": "56ce93b",
+  "url": "https://github.com/slash-builder/storage-kit/commit/56ce93b0507f8b2bd231da74b3aa377f50f793f6",
+  "pr": "https://github.com/slash-builder/storage-kit/pull/18"
+ },
+ {
+  "date": "2026-11-25",
+  "time": "2026-11-25T00:40:08Z",
+  "repo": "slash-builder/storage-kit",
+  "name": "storage-kit",
+  "message": "feat(ns): add the namespace layer, one file tree over mounted backends",
+  "sha": "1b681b5",
+  "url": "https://github.com/slash-builder/storage-kit/commit/1b681b54889022f02683dd608b5e1741678facf7",
+  "pr": "https://github.com/slash-builder/storage-kit/pull/17"
+ },
+ {
+  "date": "2026-11-23",
+  "time": "2026-11-23T01:43:08Z",
+  "repo": "slash-builder/bitchain",
+  "name": "bitchain",
+  "message": "fix(deps): update url to 2.5.9 (RUSTSEC-2026-0592)",
+  "sha": "2b60f66",
+  "url": "https://github.com/slash-builder/bitchain/commit/2b60f66b225b7391aca0a0f9365ac5e51f925c9b",
+  "pr": "https://github.com/slash-builder/bitchain/pull/6"
+ },
+ {
+  "date": "2026-11-23",
+  "time": "2026-11-23T01:42:59Z",
+  "repo": "slash-builder/substrate-kit",
+  "name": "substrate-kit",
+  "message": "fix(deps): update url to 2.5.9 (RUSTSEC-2026-0592)",
+  "sha": "c225e61",
+  "url": "https://github.com/slash-builder/substrate-kit/commit/c225e61de1edc11800770dda7a5c4cba92b3dfed",
+  "pr": "https://github.com/slash-builder/substrate-kit/pull/9"
+ },
+ {
+  "date": "2026-11-23",
+  "time": "2026-11-23T01:42:51Z",
+  "repo": "slash-builder/storage-kit",
+  "name": "storage-kit",
+  "message": "fix(deps): update url to 2.5.9 (RUSTSEC-2026-0592)",
+  "sha": "c90698c",
+  "url": "https://github.com/slash-builder/storage-kit/commit/c90698c029793d72c4eb7a0b813d10d296beaa59",
+  "pr": "https://github.com/slash-builder/storage-kit/pull/10"
+ },
+ {
+  "date": "2026-11-23",
+  "time": "2026-11-23T01:42:43Z",
+  "repo": "slash-builder/service-kit",
+  "name": "service-kit",
+  "message": "fix(deps): update url to 2.5.9 (RUSTSEC-2026-0592)",
+  "sha": "709654a",
+  "url": "https://github.com/slash-builder/service-kit/commit/709654af7d75c422b25c5d81d1cd43d7478bb5da",
+  "pr": "https://github.com/slash-builder/service-kit/pull/13"
+ },
+ {
+  "date": "2026-11-23",
+  "time": "2026-11-23T01:42:34Z",
+  "repo": "slash-builder/identity-kit",
+  "name": "identity-kit",
+  "message": "fix(deps): update url to 2.5.9 (RUSTSEC-2026-0592)",
+  "sha": "a3e8367",
+  "url": "https://github.com/slash-builder/identity-kit/commit/a3e8367c80ef175dce4720cddab1b20cd14f8f71",
+  "pr": "https://github.com/slash-builder/identity-kit/pull/14"
+ },
+ {
+  "date": "2026-11-21",
+  "time": "2026-11-21T23:33:28Z",
+  "repo": "slash-builder/service-kit",
+  "name": "service-kit",
+  "message": "build: raise the minimum supported Rust version to 1.85",
+  "sha": "fdec8b7",
+  "url": "https://github.com/slash-builder/service-kit/commit/fdec8b7a219d3d4d89ab57a823373004cacdd937",
+  "pr": "https://github.com/slash-builder/service-kit/pull/12"
+ },
+ {
+  "date": "2026-11-21",
+  "time": "2026-11-21T23:33:20Z",
+  "repo": "slash-builder/spec-kit",
+  "name": "spec-kit",
+  "message": "build: raise the minimum supported Rust version to 1.85",
+  "sha": "fb9b97a",
+  "url": "https://github.com/slash-builder/spec-kit/commit/fb9b97abbfa52b8378db62fcc293e571a79261e0",
+  "pr": "https://github.com/slash-builder/spec-kit/pull/11"
+ },
+ {
+  "date": "2026-11-21",
+  "time": "2026-11-21T00:54:18Z",
+  "repo": "slash-builder/identity-kit",
+  "name": "identity-kit",
+  "message": "chore: forbid unsafe code",
+  "sha": "0cc35e5",
+  "url": "https://github.com/slash-builder/identity-kit/commit/0cc35e588aeea05009312af22ccc4ef1e8341b88",
+  "pr": "https://github.com/slash-builder/identity-kit/pull/9"
+ },
+ {
+  "date": "2026-11-21",
+  "time": "2026-11-21T00:54:02Z",
+  "repo": "slash-builder/storage-kit",
+  "name": "storage-kit",
+  "message": "docs: date the 0.2.0 changelog heading",
+  "sha": "19a0fa1",
+  "url": "https://github.com/slash-builder/storage-kit/commit/19a0fa167698f61821082e71a0e67cfdc4255fef",
+  "pr": "https://github.com/slash-builder/storage-kit/pull/8"
+ },
+ {
+  "date": "2026-11-21",
+  "time": "2026-11-21T00:53:53Z",
+  "repo": "slash-builder/substrate-kit",
+  "name": "substrate-kit",
+  "message": "docs: document the public API; forbid unsafe code",
+  "sha": "ae5b9dd",
+  "url": "https://github.com/slash-builder/substrate-kit/commit/ae5b9ddc2bfdd90b76c117ee5e449d56ee45ab37",
+  "pr": "https://github.com/slash-builder/substrate-kit/pull/6"
+ },
+ {
+  "date": "2026-11-21",
+  "time": "2026-11-21T00:53:44Z",
+  "repo": "slash-builder/service-kit",
+  "name": "service-kit",
+  "message": "docs: document the public API; forbid unsafe code outside tests",
+  "sha": "4d4e7d3",
+  "url": "https://github.com/slash-builder/service-kit/commit/4d4e7d3d53c9725b28b604e9164ae66640528255",
+  "pr": "https://github.com/slash-builder/service-kit/pull/10"
+ },
+ {
+  "date": "2026-11-21",
+  "time": "2026-11-21T00:53:30Z",
+  "repo": "slash-builder/identity-kit",
+  "name": "identity-kit",
+  "message": "build: raise the minimum supported Rust version to 1.89",
+  "sha": "977121a",
+  "url": "https://github.com/slash-builder/identity-kit/commit/977121a04da4cf21ee154a315d4bcbfe76ed4bf4",
+  "pr": "https://github.com/slash-builder/identity-kit/pull/8"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T01:05:16Z",
+  "repo": "slash-builder/spec-kit",
+  "name": "spec-kit",
+  "message": "fix: README no longer says the Kit ecosystem includes Dart libraries",
+  "sha": "1af6599",
+  "url": "https://github.com/slash-builder/spec-kit/commit/1af659944d2d32f7f171002d12c38d5329ea0728",
+  "pr": "https://github.com/slash-builder/spec-kit/pull/8"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T00:57:04Z",
+  "repo": "slash-builder/app-context-kit",
+  "name": "app-context-kit",
+  "message": "ci: automate releases with release-plz (release PR, merge publishes)",
+  "sha": "a3b0636",
+  "url": "https://github.com/slash-builder/app-context-kit/commit/a3b0636f8657fb6c4d7599425ef6305361e2ea31",
+  "pr": "https://github.com/slash-builder/app-context-kit/pull/9"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T00:53:46Z",
+  "repo": "slash-builder/app-context-kit",
+  "name": "app-context-kit",
+  "message": "chore(deny): record the chrono unmaintained notice (RUSTSEC-2026-0543) as dated debt",
+  "sha": "349d4fc",
+  "url": "https://github.com/slash-builder/app-context-kit/commit/349d4fc360b1977eca9fac0a36f99419e187803c",
+  "pr": "https://github.com/slash-builder/app-context-kit/pull/10"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T00:53:25Z",
+  "repo": "slash-builder/storage-kit",
+  "name": "storage-kit",
+  "message": "ci: automate releases with release-plz (release PR, merge publishes)",
+  "sha": "11a6481",
+  "url": "https://github.com/slash-builder/storage-kit/commit/11a648159404682d9b13cda1ebbd11415b182587",
+  "pr": "https://github.com/slash-builder/storage-kit/pull/7"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T00:53:02Z",
+  "repo": "slash-builder/bitchain",
+  "name": "bitchain",
+  "message": "ci: automate releases with release-plz (release PR, merge publishes)",
+  "sha": "c5fd535",
+  "url": "https://github.com/slash-builder/bitchain/commit/c5fd535e6722bd860ae0cdb9501589a8ac930eaa",
+  "pr": "https://github.com/slash-builder/bitchain/pull/4"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T00:52:57Z",
+  "repo": "slash-builder/substrate-kit",
+  "name": "substrate-kit",
+  "message": "ci: automate releases with release-plz (release PR, merge publishes)",
+  "sha": "d5ea51a",
+  "url": "https://github.com/slash-builder/substrate-kit/commit/d5ea51ac64becd1f7fa58a6d1ddaa9f683199c3c",
+  "pr": "https://github.com/slash-builder/substrate-kit/pull/5"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T00:52:52Z",
+  "repo": "slash-builder/identity-kit",
+  "name": "identity-kit",
+  "message": "ci: automate releases with release-plz (release PR, merge publishes)",
+  "sha": "9f2c5fb",
+  "url": "https://github.com/slash-builder/identity-kit/commit/9f2c5fb07e12071af337f8b5a7752e87ad3cf49d",
+  "pr": "https://github.com/slash-builder/identity-kit/pull/7"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T00:52:36Z",
+  "repo": "slash-builder/service-kit",
+  "name": "service-kit",
+  "message": "ci: automate releases with release-plz (release PR, merge publishes)",
+  "sha": "fa2557c",
+  "url": "https://github.com/slash-builder/service-kit/commit/fa2557cf9cffd2fac9ff5cd5ff52fac5b01aac5a",
+  "pr": "https://github.com/slash-builder/service-kit/pull/9"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T00:52:30Z",
+  "repo": "slash-builder/spec-kit",
+  "name": "spec-kit",
+  "message": "ci: automate releases with release-plz (release PR, merge publishes)",
+  "sha": "7c55f97",
+  "url": "https://github.com/slash-builder/spec-kit/commit/7c55f9761117fc500a5986b27029c5ffea059165",
+  "pr": "https://github.com/slash-builder/spec-kit/pull/6"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T00:32:30Z",
+  "repo": "slash-builder/storage-kit",
+  "name": "storage-kit",
+  "message": "chore(deny): record the chrono unmaintained notice (RUSTSEC-2026-0543) as dated debt",
+  "sha": "1264ecf",
+  "url": "https://github.com/slash-builder/storage-kit/commit/1264ecf6a4f2e693afbdd001d727a3585eeadc0b",
+  "pr": "https://github.com/slash-builder/storage-kit/pull/6"
+ },
+ {
+  "date": "2026-11-18",
+  "time": "2026-11-18T00:25:31Z",
+  "repo": "slash-builder/spec-kit",
+  "name": "spec-kit",
+  "message": "docs: fix issue template and security links copied from another Kit",
+  "sha": "a917d34",
+  "url": "https://github.com/slash-builder/spec-kit/commit/a917d34c833c0796f1d71d4fcc19238a51b3d23a",
+  "pr": "https://github.com/slash-builder/spec-kit/pull/7"
+ },
+ {
+  "date": "2026-11-17",
+  "time": "2026-11-17T14:09:19Z",
+  "repo": "slash-builder/bitchain",
+  "name": "bitchain",
+  "message": "bitchain: public release candidate (single clean commit)",
+  "sha": "f8acda9",
+  "url": "https://github.com/slash-builder/bitchain/commit/f8acda9ac7f69b6611e38c0e90b27ca0f9422895",
+  "pr": null
+ },
+ {
+  "date": "2026-11-17",
+  "time": "2026-11-17T14:07:59Z",
+  "repo": "slash-builder/substrate-kit",
+  "name": "substrate-kit",
+  "message": "Substrate Kit: public release candidate (single clean commit)",
+  "sha": "365157e",
+  "url": "https://github.com/slash-builder/substrate-kit/commit/365157e29ed00197b10c0fa78ea8a2a3f72acf64",
+  "pr": null
+ },
+ {
+  "date": "2026-11-17",
+  "time": "2026-11-17T12:49:58Z",
+  "repo": "slash-builder/identity-kit",
+  "name": "identity-kit",
+  "message": "Identity Kit: public release candidate (single clean commit)",
+  "sha": "a6ee413",
+  "url": "https://github.com/slash-builder/identity-kit/commit/a6ee413945147814b00403f5de94ea7358dff088",
+  "pr": null
+ },
+ {
+  "date": "2026-11-17",
+  "time": "2026-11-17T12:42:19Z",
+  "repo": "slash-builder/storage-kit",
+  "name": "storage-kit",
+  "message": "Storage Kit: public release candidate (single clean commit)",
+  "sha": "64d3644",
+  "url": "https://github.com/slash-builder/storage-kit/commit/64d36446df47ec2ffea0139b4095274f48ea142b",
+  "pr": null
+ },
+ {
+  "date": "2026-11-17",
+  "time": "2026-11-17T02:19:21Z",
+  "repo": "slash-builder/service-kit",
+  "name": "service-kit",
+  "message": "Service Kit: public release candidate (single clean commit)",
+  "sha": "a26f0ec",
+  "url": "https://github.com/slash-builder/service-kit/commit/a26f0ecc01b7dd46bbff60856313759ba60a356d",
+  "pr": null
+ },
+ {
+  "date": "2026-11-17",
+  "time": "2026-11-17T00:59:13Z",
+  "repo": "slash-builder/spec-kit",
+  "name": "spec-kit",
+  "message": "Spec Kit: public release candidate (single clean commit)",
+  "sha": "52e665c",
+  "url": "https://github.com/slash-builder/spec-kit/commit/52e665cc4da8d5467f885c379e89f4b40791472f",
+  "pr": null
+ },
+ {
+  "date": "2026-11-16",
+  "time": "2026-11-16T02:54:09Z",
+  "repo": "benixos/book",
+  "name": "book",
+  "message": "Trim the book to design and state",
+  "sha": "43720d4",
+  "url": "https://github.com/benixos/book/commit/43720d460cae84d7284ac0a78b4c8081955286f8",
+  "pr": null
+ },
+ {
+  "date": "2026-11-16",
+  "time": "2026-11-16T02:43:51Z",
+  "repo": "benixos/book",
+  "name": "book",
+  "message": "Document publishing and add a live-site validation script",
+  "sha": "36ace75",
+  "url": "https://github.com/benixos/book/commit/36ace75f418f948f84968025a72ec87fa95cde93",
+  "pr": null
+ },
+ {
+  "date": "2026-11-16",
+  "time": "2026-11-16T01:58:05Z",
+  "repo": "benixos/book",
+  "name": "book",
+  "message": "Add licences, README and ignore rules",
+  "sha": "1966ec7",
+  "url": "https://github.com/benixos/book/commit/1966ec757675db7ed8e4c4c9890928d3d06256bb",
+  "pr": null
+ },
+ {
+  "date": "2026-11-16",
+  "time": "2026-11-16T01:58:05Z",
+  "repo": "benixos/book",
+  "name": "book",
+  "message": "Add the first public edition of the BenixOS Book and its static-site build",
+  "sha": "88fb6b0",
+  "url": "https://github.com/benixos/book/commit/88fb6b072bcad9ff088dfeb0a2a3c4f4c50baa75",
+  "pr": null
+ },
+ {
+  "date": "2026-10-29",
+  "time": "2026-10-29T04:26:32Z",
+  "repo": "slash-builder/hearth",
+  "name": "hearth",
+  "message": "docs: fix stale repoint sentence, note reference impls are not public",
+  "sha": "091870f",
+  "url": "https://github.com/slash-builder/hearth/commit/091870f130c06a2737adc16e87083692ccf328b4",
+  "pr": null
+ },
+ {
+  "date": "2026-10-27",
+  "time": "2026-10-27T23:09:35Z",
+  "repo": "slash-builder/hearth",
+  "name": "hearth",
+  "message": "docs: correct stale encryption and implementation status lines (LS-58)",
+  "sha": "12fc799",
+  "url": "https://github.com/slash-builder/hearth/commit/12fc799aca195a98b0c9a916e475243fdda4bfe0",
+  "pr": null
+ },
+ {
+  "date": "2026-10-26",
+  "time": "2026-10-26T15:17:14Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "kit-book: app-context-kit is public (kits.lock), pulled reference pages link to the public repository",
+  "sha": "26cab22",
+  "url": "https://github.com/slash-builder/kit-book/commit/26cab224c625ebb32542d32e4d508f8e15ea0a1b",
+  "pr": null
+ },
+ {
+  "date": "2026-10-26",
+  "time": "2026-10-26T02:44:58Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "kit-book: kits.lock names the real repository slash-builder/app-context-kit (private until the release), publishing page updated",
+  "sha": "3368156",
+  "url": "https://github.com/slash-builder/kit-book/commit/336815672c9e8f9ea078f346166a8298bee76b00",
+  "pr": null
+ },
+ {
+  "date": "2026-10-26",
+  "time": "2026-10-26T02:40:11Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "kit-book: real contacts (conduct@ and security@slashbuilder.com), re-pin to the signed release candidate 4797e81",
+  "sha": "02bc465",
+  "url": "https://github.com/slash-builder/kit-book/commit/02bc4659478f88c665e3e6d6dba83af649012c60",
+  "pr": null
+ },
+ {
+  "date": "2026-10-26",
+  "time": "2026-10-26T02:37:47Z",
+  "repo": "slash-builder/app-context-kit",
+  "name": "app-context-kit",
+  "message": "App Context Kit: public release candidate (single clean commit)",
+  "sha": "4797e81",
+  "url": "https://github.com/slash-builder/app-context-kit/commit/4797e81d83b0c1ef6cd297c947751680f302c7bd",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T03:23:35Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "kit-book: final name lock (app id prefix com.slashbuilder.demo, App Context Kit and Venue final), crate slashbuilder-app-context-kit, re-pin to the CI-verified candidate 98954db",
+  "sha": "ad9df44",
+  "url": "https://github.com/slash-builder/kit-book/commit/ad9df44115cb2f279f1ebb66a3e9105f6b7a6356",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T02:49:00Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "Book: do not name the private cargo registry in public text",
+  "sha": "4c62c85",
+  "url": "https://github.com/slash-builder/kit-book/commit/4c62c85186486c8577d6ec0c4ba3478e7ec4d42e",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T02:47:36Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "docs: say what the Linux smoke test shows; re-pin the App Context Kit pages that say the same",
+  "sha": "7af4906",
+  "url": "https://github.com/slash-builder/kit-book/commit/7af49063074eb3d246018c059d7006df8035ac1b",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T02:39:03Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "Add make linux-smoke: headless Linux build-and-launch test of the demo apps in Docker",
+  "sha": "49bb259",
+  "url": "https://github.com/slash-builder/kit-book/commit/49bb259458e2e44172a67a49740377bcbdb11153",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T01:25:18Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "Pin app-context-kit to the final release candidate (518ca20) and re-pull its pages",
+  "sha": "db97cf7",
+  "url": "https://github.com/slash-builder/kit-book/commit/db97cf7b948ad954be10e57b15a06170ced31cfa",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T01:20:04Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "tests: strict mode of check-public; stranger-test summary width",
+  "sha": "9311853",
+  "url": "https://github.com/slash-builder/kit-book/commit/93118532ea82c6aec3a1f0b158bb6e3755944c14",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T01:08:25Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "make go-public-check and make stranger-test; docs for the launch tooling",
+  "sha": "77e0ff0",
+  "url": "https://github.com/slash-builder/kit-book/commit/77e0ff030ca6afd511582a80b460239a66f892de",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T01:08:15Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "Community files: Code of Conduct (Contributor Covenant 2.1) and SECURITY.md",
+  "sha": "56dffa2",
+  "url": "https://github.com/slash-builder/kit-book/commit/56dffa2e749283bbf6d5b8fe15cd49c4705a2334",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T01:08:15Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "THIRD-PARTY-NOTICES.md for the vendored mermaid bundle",
+  "sha": "198f3c0",
+  "url": "https://github.com/slash-builder/kit-book/commit/198f3c03770183cc33d16d4fb78280f8b1d6c09a",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T01:08:15Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "tools: skip an app whose Kit is not fetched (apps/<app>/kits.need)",
+  "sha": "8051bbc",
+  "url": "https://github.com/slash-builder/kit-book/commit/8051bbc7391e0a9f28c8e420310ef87f10318706",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T00:42:47Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "notes_rust: rename the storage-partition label to the new Kit name",
+  "sha": "2655f41",
+  "url": "https://github.com/slash-builder/kit-book/commit/2655f4116374895da723c16450ce30aacefd6094",
+  "pr": null
+ },
+ {
+  "date": "2026-10-25",
+  "time": "2026-10-25T00:40:19Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "rename: Application Kit becomes App Context Kit in the book (naming ruling 2026-10-25)",
+  "sha": "9a6f7b9",
+  "url": "https://github.com/slash-builder/kit-book/commit/9a6f7b97dbe56521b8529c864d3cb7b2f4d1b207",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T18:48:48Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "docs(book): re-pull the Application Kit pages at the adopt-API release candidate; say what the Rust-core app covers and what it does not",
+  "sha": "e94ff81",
+  "url": "https://github.com/slash-builder/kit-book/commit/e94ff8116aa42a5ac72f3e3a02d1eb17331b6f42",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T18:38:54Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "feat(tools): make frb, a doctor check for flutter_rust_bridge_codegen, app cargo and integration suites, docs",
+  "sha": "1494ac8",
+  "url": "https://github.com/slash-builder/kit-book/commit/1494ac8f8c211651fdf94c82a11a31e3675b1469",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T18:38:54Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "feat(apps): notes_rust README, smoke test, clippy and fmt, macOS deployment target",
+  "sha": "e961be4",
+  "url": "https://github.com/slash-builder/kit-book/commit/e961be4084682ea38c54bce4f97ab1f370f2f146",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T18:25:48Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "fix(site): site-check accepts mdBook's own noindex on print.html and toc.html when indexable",
+  "sha": "1716499",
+  "url": "https://github.com/slash-builder/kit-book/commit/1716499b35d004e5a636c970757249033c9c8562",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T18:25:19Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "feat(site): make the book a website for kits.slashbuilder.com, repo-side only",
+  "sha": "636f07d",
+  "url": "https://github.com/slash-builder/kit-book/commit/636f07d395171b9cc27b601426f7cceef0397ec4",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T16:07:27Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "feat(apps): notes_rust, a Flutter UI over a Rust core that uses the Storage Kit and the Application Kit",
+  "sha": "569770a",
+  "url": "https://github.com/slash-builder/kit-book/commit/569770a3b0d0d8051293670d9305d18be5361d1d",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T16:07:27Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "feat(kits): pin the Storage Kit; kits.override for a local Kit checkout",
+  "sha": "174004c",
+  "url": "https://github.com/slash-builder/kit-book/commit/174004c58caa069e019e20c1b287a50fa6a3a814",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T16:01:26Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "docs(book): re-pin the Application Kit without build-history wording; link Repository home and Contributing to the catalog entry",
+  "sha": "85b90f7",
+  "url": "https://github.com/slash-builder/kit-book/commit/85b90f76bf22e97abf910e6cdfb023ab4baede8a",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T15:50:47Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "docs(book): re-pin the Application Kit to the reworded release candidate and re-pull its pages",
+  "sha": "7177800",
+  "url": "https://github.com/slash-builder/kit-book/commit/71778006d740920abd354e117f5460d30f77ec46",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T15:41:30Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "docs(book): pull the Application Kit reference pages at the pinned commit",
+  "sha": "972d4c5",
+  "url": "https://github.com/slash-builder/kit-book/commit/972d4c5ce588064b378d1df81f4cab85c9bdb0cc",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T15:41:30Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "feat(tools): add make docs-pull to pull each Kit's reference docs into the book",
+  "sha": "d07cae2",
+  "url": "https://github.com/slash-builder/kit-book/commit/d07cae24a6d1b082259cf43d0222502254d1136a",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T15:31:14Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "Pin application-kit to the scrubbed release candidate; drop the private venue-kit pin",
+  "sha": "0c6f58a",
+  "url": "https://github.com/slash-builder/kit-book/commit/0c6f58a44bb9a21fb7fd154e6c27b6e78d3e8f6e",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T15:28:45Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "fix(tools): keep repository names out of tools/kit-visibility.tsv",
+  "sha": "6dc5ef8",
+  "url": "https://github.com/slash-builder/kit-book/commit/6dc5ef8383023e93bdecbc1ad7843c9b27f2ca34",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T15:23:09Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "feat(book): generate the Kit catalog from the registry",
+  "sha": "39e4255",
+  "url": "https://github.com/slash-builder/kit-book/commit/39e4255414814d758d95d2c00f3af01e505aed9d",
+  "pr": null
+ },
+ {
+  "date": "2026-10-24",
+  "time": "2026-10-24T15:05:55Z",
+  "repo": "slash-builder/kit-book",
+  "name": "kit-book",
+  "message": "Skeleton of The Kit Book: book, demo apps, Makefile and tools",
+  "sha": "72752a0",
+  "url": "https://github.com/slash-builder/kit-book/commit/72752a0315a772b6e04d23e01396c537aa307cf5",
+  "pr": null
+ },
+ {
+  "date": "2026-10-06",
+  "time": "2026-10-06T23:05:07Z",
+  "repo": "slash-builder/hearth",
+  "name": "hearth",
+  "message": "docs(encryption): §3.5 — credential delivery for unattended services and upstream credentials",
+  "sha": "a782866",
+  "url": "https://github.com/slash-builder/hearth/commit/a7828663839790255a1ed2cf5e28132d5118524e",
+  "pr": null
+ },
+ {
+  "date": "2026-09-23",
+  "time": "2026-09-23T01:27:43Z",
+  "repo": "slash-builder/benix-claim-agent",
+  "name": "benix-claim-agent",
+  "message": "feat: person-owned claim; discard TPM lockoutAuth at claim",
+  "sha": "0c065b5",
+  "url": "https://github.com/slash-builder/benix-claim-agent/commit/0c065b5dd892eb7fe308a7866d2626a1cf1983c9",
+  "pr": "https://github.com/slash-builder/benix-claim-agent/pull/6"
+ },
+ {
+  "date": "2026-09-18",
+  "time": "2026-09-18T23:25:14Z",
+  "repo": "slash-builder/benix-mdns-advertiser",
+  "name": "benix-mdns-advertiser",
+  "message": "ci: pin the build agent, fix CARGO_HOME, retire GitHub Actions",
+  "sha": "d038c0a",
+  "url": "https://github.com/slash-builder/benix-mdns-advertiser/commit/d038c0a37e9c6cff7ba74408a73e36af4c708588",
+  "pr": "https://github.com/slash-builder/benix-mdns-advertiser/pull/5"
+ },
+ {
+  "date": "2026-09-18",
+  "time": "2026-09-18T23:25:10Z",
+  "repo": "slash-builder/benix-claim-agent",
+  "name": "benix-claim-agent",
+  "message": "ci: pin the build agent, fix CARGO_HOME, retire GitHub Actions",
+  "sha": "5e8b01c",
+  "url": "https://github.com/slash-builder/benix-claim-agent/commit/5e8b01c500ebd3e3b983795b2bf80cfce0442baf",
+  "pr": "https://github.com/slash-builder/benix-claim-agent/pull/5"
+ },
+ {
+  "date": "2026-09-06",
+  "time": "2026-09-06T21:16:04Z",
+  "repo": "slash-builder/hearth",
+  "name": "hearth",
+  "message": "schema: fold the security-engineer's retention_key ruling up into canonical",
+  "sha": "b583364",
+  "url": "https://github.com/slash-builder/hearth/commit/b583364609660a2feb3b6927c82edbcda3734e0a",
+  "pr": null
+ },
+ {
+  "date": "2026-09-06",
+  "time": "2026-09-06T21:12:42Z",
+  "repo": "slash-builder/hearth",
+  "name": "hearth",
+  "message": "schema: ratify retention class, DDeliver.retained, typed ErrorDetails; confirm TSubscribe field 2 reserved",
+  "sha": "4e2a786",
+  "url": "https://github.com/slash-builder/hearth/commit/4e2a78681aab8f4828ebb58c7bcfe552c30d35f2",
+  "pr": null
+ },
+ {
+  "date": "2026-09-05",
+  "time": "2026-09-05T15:15:11Z",
+  "repo": "slash-builder/hearth",
+  "name": "hearth",
+  "message": "docs(encryption): correct stale \"nothing implemented\" status (E0/E1 are real, shipped)",
+  "sha": "d462b85",
+  "url": "https://github.com/slash-builder/hearth/commit/d462b8552cda8df957733f0df3d5ba1aa03a8e26",
+  "pr": null
+ },
+ {
+  "date": "2026-09-05",
+  "time": "2026-09-05T03:51:17Z",
+  "repo": "slash-builder/benix-mdns-advertiser",
+  "name": "benix-mdns-advertiser",
+  "message": "fix: enable mdns-sd's logging feature, bridge it into tracing",
+  "sha": "d4dbd40",
+  "url": "https://github.com/slash-builder/benix-mdns-advertiser/commit/d4dbd40a147e9f4c98e5cf21e5bd3da1dd1f7966",
+  "pr": "https://github.com/slash-builder/benix-mdns-advertiser/pull/4"
+ },
+ {
+  "date": "2026-09-04",
+  "time": "2026-09-04T19:20:42Z",
+  "repo": "slash-builder/benix-claim-agent",
+  "name": "benix-claim-agent",
+  "message": "fix: write the claim screen directly to /dev/tty1, not stdout (§9rr tty1 follow-up)",
+  "sha": "9ad5762",
+  "url": "https://github.com/slash-builder/benix-claim-agent/commit/9ad5762f0938740b94764fdada60181c595054e2",
+  "pr": "https://github.com/slash-builder/benix-claim-agent/pull/4"
+ },
+ {
+  "date": "2026-09-04",
+  "time": "2026-09-04T18:54:36Z",
+  "repo": "slash-builder/benix-claim-agent",
+  "name": "benix-claim-agent",
+  "message": "feat: unclaimed-box claim screen — QR code + grouped text (§9rr)",
+  "sha": "0c2aabe",
+  "url": "https://github.com/slash-builder/benix-claim-agent/commit/0c2aabe746f2a099142d7728df3d9ab608222579",
+  "pr": null
+ },
+ {
+  "date": "2026-09-04",
+  "time": "2026-09-04T05:06:16Z",
+  "repo": "slash-builder/benix-claim-agent",
+  "name": "benix-claim-agent",
+  "message": "fix(ci): musl cross-compile stage fails on apt-get as non-root UID",
+  "sha": "21bae64",
+  "url": "https://github.com/slash-builder/benix-claim-agent/commit/21bae6410d73c444ab42ffc236efb84d1e088d85",
+  "pr": "https://github.com/slash-builder/benix-claim-agent/pull/2"
+ },
+ {
+  "date": "2026-09-04",
+  "time": "2026-09-04T03:29:16Z",
+  "repo": "slash-builder/benix-claim-agent",
+  "name": "benix-claim-agent",
+  "message": "feat: local-only claim protocol (§9hh/§9ii) — mutual proof-of-possession, secret never on the wire",
+  "sha": "9c6a3ab",
+  "url": "https://github.com/slash-builder/benix-claim-agent/commit/9c6a3ab2b921acec9bd2b1760c392fefc37bb60f",
+  "pr": null
+ }
+]

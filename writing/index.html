@@ -1,0 +1,15 @@
+---
+layout: default
+title: Writing
+description: The BenixOS build log, written on dlockamy.com.
+---
+<h1>Writing</h1>
+<p>BenixOS is built in the open on dlockamy.com, as a first-person build log: what was built, what broke, and what isn't done. This page lists the posts about BenixOS, newest first. Each one links to the full post there.</p>
+<ul class="plain">
+{% for p in site.data.writing %}
+  <li>
+    <a href="{{ p.url }}">{{ p.title }}</a> <span class="meta">· {{ p.date | date: "%-d %B %Y" }}</span>
+    {% if p.excerpt != "" %}<p>{{ p.excerpt }}</p>{% endif %}
+  </li>
+{% endfor %}
+</ul>

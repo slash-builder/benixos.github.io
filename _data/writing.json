@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-11-23",
+  "title": "BenixOS Has a Window Now",
+  "excerpt": "This weekend BenixOS felt like it was getting somewhere: the first round of live UI work, with a taskbar launcher for native apps that run in their own windows. A short tour of Casement, the window shell, and the eleven apps on it.",
+  "url": "https://dlockamy.com/posts/2026/11/23/benixos-has-a-window-now/"
+ },
+ {
+  "date": "2026-11-16",
+  "title": "I Got Four Machines to Act Like One Computer. It Isn't Allowed to Do Anything Yet.",
+  "excerpt": "Getting four ordinary lab machines to work as one showed me what BenixOS, the distributed OS I'm building, is, how far along it is, and where it's going. A progress update, including what four rounds of review found.",
+  "url": "https://dlockamy.com/posts/2026/11/16/benixos-running-on-four-machines/"
+ },
+ {
+  "date": "2026-11-02",
+  "title": "Hearth: The Plan 9 Half",
+  "excerpt": "Part 3: Hearth, a small open protocol that borrows 9P's discipline and applies it to a household instead of a data center.",
+  "url": "https://dlockamy.com/posts/2026/11/02/hearth-the-plan-9-half/"
+ },
+ {
+  "date": "2026-10-26",
+  "title": "What a Kit Is",
+  "excerpt": "Part 2: what I mean by a Kit, where the idea comes from, the rules every Kit follows, and an honest look at where the Kits stand today. The first ones are opening up.",
+  "url": "https://dlockamy.com/posts/2026/10/26/what-a-kit-is/"
+ },
+ {
+  "date": "2026-10-19",
+  "title": "Where an OS Idea Started",
+  "excerpt": "For years I've had a large OS platform project in mind. A couple of months ago I bet that AI could finally get it off the back burner. It's making progress, so this is the start of a series about the SlashBuilder Kits: what they are and what they're for. Part 1 is where the idea came from: BeOS and Plan 9.",
+  "url": "https://dlockamy.com/posts/2026/10/19/where-an-os-idea-started/"
+ }
+]
