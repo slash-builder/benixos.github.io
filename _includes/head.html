@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="BenixOS is an open-source distributed operating system that makes the machines you own work as one system, built from Kits over the Hearth protocol. It is early and not yet released.">
+<meta name="description" content="{{ page.description | default: 'BenixOS is an open-source distributed operating system that makes the machines you own work as one system, built from Kits over the Hearth protocol. It is early and not yet released.' }}">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
@@ -16,21 +16,4 @@
 <meta property="og:image:alt" content="BenixOS logo. BenixOS is an open-source distributed operating system that makes the machines you own work as one system. It is early and not yet released.">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="An open-source distributed operating system that makes the machines you own work as one system. It is early and not yet released.">
-<style>
-  :root { --ink:#1E1A16; --paper:#FAF9F7; --muted:#5A5049; --rule:#E5E0D8; }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink:#F2EFE9; --paper:#161310; --muted:#A89E8E; --rule:#3D3630; }
-  }
-  * { box-sizing: border-box; }
-  html { background: var(--paper); color: var(--ink); }
-  body { margin: 0; font: 17px/1.6 "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
-  main { max-width: 38rem; margin: 0 auto; padding: 4.5rem 1.5rem 3rem; }
-  .mark img { height: 3rem; width: auto; display: block; }
-  .status { margin: 2.5rem 0 1.5rem; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
-  p { margin: 0 0 1.1rem; }
-  a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
-  a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-  ul.links { list-style: none; padding: 0; margin: 2rem 0 0; border-top: 1px solid var(--rule); }
-  ul.links li { padding: 0.7rem 0; border-bottom: 1px solid var(--rule); }
-  footer { margin-top: 3rem; font-size: 0.85rem; color: var(--muted); }
-</style>
+<link rel="stylesheet" href="/assets/site.css">

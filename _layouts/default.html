@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>{% if page.title %}{{ page.title }} · BenixOS{% else %}BenixOS{% endif %}</title>
+{% include head.html %}
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <a class="home" href="/">
+    <picture>
+      <source srcset="/assets/brand/lockup-reverse.svg" media="(prefers-color-scheme: dark)">
+      <img src="/assets/brand/lockup.svg" alt="BenixOS home" width="118" height="30">
+    </picture>
+  </a>
+  <nav class="site" aria-label="Site">
+    {% assign nav = "/writing/|Writing,/changes/|Changes,/code/|Code" | split: "," %}
+    {% for item in nav %}{% assign p = item | split: "|" %}<a href="{{ p[0] }}"{% if page.url == p[0] %} aria-current="page"{% endif %}>{{ p[1] }}</a>
+    {% endfor %}<a href="https://book.benixos.com/">The Book</a>
+  </nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="site">
+  <p>BenixOS is free and open source, a <a href="https://github.com/slash-builder">SlashBuilder</a> project. Pre-release.</p>
+  <p>BenixOS is an independent project. It is not affiliated with or endorsed by the owners of Plan 9 from Bell Labs or BeOS.</p>
+  <p><a href="https://github.com/slash-builder/benixos.github.io/issues">Contact: open an issue</a></p>
+</footer>
+</div>
+</body>
+</html>
