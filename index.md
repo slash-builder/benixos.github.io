@@ -9,7 +9,7 @@ Pre-release. Not ready to install.
 
 BenixOS is a distributed operating system: one namespace, identity and placement across the machines a person or household owns. It is built from small Rust libraries called Kits, and its nodes talk over the open Hearth protocol. Its ideas come from Plan 9 (namespaces) and BeOS (the Kit model).
 
-Today it runs as one command-line tool and kernel, `benix`, on ordinary Linux, with Macs joining as clients, on a few machines in its maintainer's house. It is not released and not yet ready for anyone else to install.
+Today it is operated through one command-line tool, `benix`, on a few Linux machines in its maintainer's house, with two Macs in the same cluster as clients. It is not released and not yet ready for anyone else to install.
 
 BenixOS is free and open source, a SlashBuilder project.
 
@@ -31,7 +31,7 @@ From the Book's [status page](https://book.benixos.com/14-status.html), a snapsh
 
 Built or running:
 - The Hearth wire spec is public, and its v0 subset is implemented.
-- The `benix` command and kernel (release line 0.2) run on a live cluster of four Linux nodes; six nodes, including two Macs, report ready.
+- The `benix` command (release line 0.2) is installed on a live cluster of four Linux nodes; six nodes, including two Macs, report ready. The kernel, `benix serve`, is built and tested but not yet shown running as a service on that cluster.
 - The exit test for line 0.1 passed on that cluster: 11 of 11 required checks. Seven are measured. Four are a person's written sign-off, and the tool labels them as such.
 - Apps are installed from owner-signed orders; twelve signed apps run on one node.
 - A local AI job can propose a change, wait for a person's approval, then land a commit. It has run end to end on a scratch repository.
