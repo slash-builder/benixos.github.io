@@ -29,6 +29,7 @@ Most BenixOS code is not published yet. These repositories are public. Status wo
 
 - [slash-builder/benix-claim-agent](https://github.com/slash-builder/benix-claim-agent): the box-side claim agent that binds a machine to its owner over the LAN.
 - [slash-builder/benix-mdns-advertiser](https://github.com/slash-builder/benix-mdns-advertiser): advertises `_benixos._tcp` over mDNS so an unclaimed machine can be found.
+- [benixos/deps-policy](https://github.com/benixos/deps-policy): the allowlists, generated cargo-deny configuration and checker for the third-party crates in the BenixOS line.
 
 ## Tools
 
