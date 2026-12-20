@@ -27,7 +27,7 @@ The layers, the three planes and who trusts whom are in [Architecture](https://b
 
 ## Where it stands
 
-From the Book's [status page](https://book.benixos.com/14-status.html), a snapshot dated 20 December 2026.
+From the Book's [status page](https://book.benixos.com/14-status.html), a snapshot dated 19 December 2026.
 
 Built or running:
 - The Hearth wire spec is public, and its v0 subset is implemented.
@@ -49,7 +49,7 @@ Not built yet:
 - A desktop session
 - A stable API on any Kit
 
-Most BenixOS code is not published yet. The Book, the Hearth spec, six Kits and two node components are public; see [Code](/code/). Progress since the snapshot is in the build log; see [Writing](/writing/).
+Most BenixOS code is not published yet. The Book, the Hearth spec, nine Kits, two node components and the dependency policy are public; see [Code](/code/). Progress since the snapshot is in the build log; see [Writing](/writing/).
 
 ## Where it is going
 
@@ -60,9 +60,11 @@ The plan, in order and with **no dates**. Each line ends with an exit test, `ben
 - **0.4, desktop:** a BenixOS desktop session, an app store that shows where an app came from, a signed macOS package, and signed updates with rollback.
 - **0.5, the household is one computer:** audio and screens that follow a person, voice, and settings that follow the person.
 - **0.6, beyond the house:** scoped peering between households or offices.
+- **0.7, Kit by Kit:** a person reviews every Kit and records a decision on each.
+- **0.8, lock-down:** an end-to-end review of the code and the interfaces, deciding what to freeze before 1.0.
 - **1.0, public:** frozen contracts and a stranger test: someone who did not build it starts from a fresh machine and follows only the Book.
 
-The detail is in the Book's [Roadmap](https://book.benixos.com/15-roadmap.html). Nothing in `0.4` or later is a commitment.
+The detail is in the Book's [Roadmap](https://book.benixos.com/15-roadmap.html). A very early sketch of a Game Kit is in [the Book](https://book.benixos.com/41-game-kit.html). Nothing in `0.4` or later is a commitment.
 
 ## Lineage
 

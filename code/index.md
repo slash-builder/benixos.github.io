@@ -18,12 +18,16 @@ Most BenixOS code is not published yet. These repositories are public. Status wo
 
 ## Kits
 
+- [slash-builder/message-kit](https://github.com/slash-builder/message-kit): the Hearth envelope, the request, response and data message grammar, and the local message bus. Pre-release; published on crates.io.
+- [slash-builder/fabric-kit](https://github.com/slash-builder/fabric-kit): the Hearth SDK: publish and subscribe, pairing and sealing primitives. Pre-release; published on crates.io.
+- [slash-builder/inference-kit](https://github.com/slash-builder/inference-kit): local-first inference orchestration: a model registry and routing with a fail-closed privacy default. Alpha; published on crates.io.
+- [slash-builder/errand-kit](https://github.com/slash-builder/errand-kit): gated, sandboxed agent runs: credentials are dropped, the verdict is computed in code, and the hand-back waits for consent. Alpha.
 - [slash-builder/spec-kit](https://github.com/slash-builder/spec-kit): conformance and spec primitives; the intended home of the Hearth and node conformance suites. Alpha.
 - [slash-builder/storage-kit](https://github.com/slash-builder/storage-kit): content-addressed storage with BLAKE3 addressing, chunking, Zstd packfiles and per-partition isolation. Alpha.
 - [slash-builder/identity-kit](https://github.com/slash-builder/identity-kit): service principals, account and family types, and an OIDC client. Alpha.
 - [slash-builder/substrate-kit](https://github.com/slash-builder/substrate-kit): the Linux and dockerd layer: container lifecycle, cgroups, mounts and principals. Alpha.
 - [slash-builder/service-kit](https://github.com/slash-builder/service-kit): an `axum` and `tower` service foundation with metrics, structured errors and an audit trail. Alpha.
-- [slash-builder/app-context-kit](https://github.com/slash-builder/app-context-kit): one spec that a Dart and a Rust implementation both pass, covering an app's identity, directories, settings, presence, Venue session and peers. Alpha.
+- [slash-builder/app-context-kit](https://github.com/slash-builder/app-context-kit): one spec that a Dart and a Rust implementation both pass, covering an app's identity, directories, settings, presence, Venue session and peers. **Legacy**: kept for history; Application Kit, which is not public yet, replaces it.
 
 ## BenixOS components
 
