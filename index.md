@@ -49,7 +49,7 @@ Not built yet:
 - A desktop session
 - A stable API on any Kit
 
-Most BenixOS code is not published yet. The Book, the Hearth spec, six Kits and two node components are public; see [Code](/code/). Progress since the snapshot is in the build log; see [Writing](/writing/).
+Most BenixOS code is not published yet. The Book, the Hearth spec, nine Kits, two node components and the dependency policy are public; see [Code](/code/). Progress since the snapshot is in the build log; see [Writing](/writing/).
 
 ## Where it is going
 
