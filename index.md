@@ -60,11 +60,11 @@ The plan, in order and with **no dates**. Each line ends with an exit test, `ben
 - **0.4, desktop:** a BenixOS desktop session, an app store that shows where an app came from, a signed macOS package, and signed updates with rollback.
 - **0.5, the household is one computer:** audio and screens that follow a person, voice, and settings that follow the person.
 - **0.6, beyond the house:** scoped peering between households or offices.
-- **0.7, lock-down:** an end-to-end review of the code and the interfaces, deciding what to freeze before 1.0.
-- **0.8, Kit by Kit:** a person reviews every Kit and records a decision on each.
+- **0.7, Kit by Kit:** a person reviews every Kit and records a decision on each.
+- **0.8, lock-down:** an end-to-end review of the code and the interfaces, deciding what to freeze before 1.0.
 - **1.0, public:** frozen contracts and a stranger test: someone who did not build it starts from a fresh machine and follows only the Book.
 
-The detail is in the Book's [Roadmap](https://book.benixos.com/15-roadmap.html). Nothing in `0.4` or later is a commitment.
+The detail is in the Book's [Roadmap](https://book.benixos.com/15-roadmap.html). A very early sketch of a Game Kit is in [the Book](https://book.benixos.com/41-game-kit.html). Nothing in `0.4` or later is a commitment.
 
 ## Lineage
 
